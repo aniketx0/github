@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Site Feedback Form</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background:#16a986;
+        padding: 20px;
+    }
+    .container {
+        max-width: 450px;
+        margin: auto;
+        background: #e1e3e4;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(87, 196, 217, 0.1);
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+    label {
+        font-weight: bold;
+        display: block;
+        margin-top: 15px;
+    }
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid 
+        #000000;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    textarea {
+        height: 100px;
+    }
+    button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        background-color: #28a745;
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #e30d0d;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Customer Feedback</h2>
+
+    <form>
+        <label for="name">Name (optional)</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="rating">Rate Your Experience</label>
+        <select id="rating">
+            <option value="">-- Select Rating --</option>
+            <option>⭐☆☆☆☆ (1 - Very Poor)</option>
+            <option>⭐⭐☆☆☆ (2 - Poor)</option>
+            <option>⭐⭐⭐☆☆ (3 - Average)</option>
+            <option>⭐⭐⭐⭐☆ (4 - Good)</option>
+            <option>⭐⭐⭐⭐⭐ (5 - Excellent)</option>
+        </select>
+
+        <label for="feedback">Your Feedback</label>
+        <textarea id="feedback" placeholder="Write your comments here..."></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+
+</body>
+</html>
